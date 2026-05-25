@@ -1,11 +1,22 @@
 # Veridrop · AI API 中转站真伪检测 / Claude · OpenAI · Gemini 中转站真假鉴定工具
 
+> **⚠️ Fork 声明**：本仓库基于 [canarybyte/veridrop](https://github.com/canarybyte/veridrop) 二次开发，遵循 **AGPL-3.0** 协议开源。原始作者：[Veridrop / canarybyte](https://github.com/canarybyte)。
+
+### 与上游的主要差异
+
+| 修改项 | 说明 |
+|--------|------|
+| 首页 UI 精简 | 移除宣传性内容，仅保留 Claude / OpenAI / Gemini 三个检测入口 + 检测算法说明 |
+| Fly.io 部署配置 | 新增 `Dockerfile`、`fly.toml`、`.dockerignore`，支持一键部署到 Fly.io |
+| 部署实例 | [veridrop-simen.fly.dev](https://veridrop-simen.fly.dev) (Tokyo nrt) |
+
+---
+
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Tests](https://github.com/canarybyte/veridrop/actions/workflows/test.yml/badge.svg)](https://github.com/canarybyte/veridrop/actions/workflows/test.yml)
-[![Live demo](https://img.shields.io/badge/demo-veridrop.org-10b981.svg)](https://veridrop.org)
+[![Upstream](https://img.shields.io/badge/upstream-canarybyte%2Fveridrop-blue.svg)](https://github.com/canarybyte/veridrop)
 
-**在线使用(无需克隆代码)**:[veridrop.org](https://veridrop.org) · 协议页直达:[Claude 中转站检测](https://veridrop.org/claude) · [OpenAI 中转站检测](https://veridrop.org/openai) · [Gemini 中转站检测](https://veridrop.org/gemini) · [中转站红黑榜](https://veridrop.org/leaderboard) · [常见问题 FAQ](https://veridrop.org/faq)
+**在线使用(无需克隆代码)**:[veridrop-simen.fly.dev](https://veridrop-simen.fly.dev) · 协议页直达:[Claude 中转站检测](https://veridrop-simen.fly.dev/claude) · [OpenAI 中转站检测](https://veridrop-simen.fly.dev/openai) · [Gemini 中转站检测](https://veridrop-simen.fly.dev/gemini)
 
 > **TL;DR (English)**: Open-source authenticity & quality detector for AI API relays
 > (proxies). Given `base_url + api_key + model`, Veridrop runs probes against the relay,

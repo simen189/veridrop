@@ -1,0 +1,51 @@
+# Version control
+.git/
+.github/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+
+# Environment files
+.env
+.env.*
+
+# Python build artifacts
+*.egg-info/
+build/
+dist/
+
+# Test & cache
+.pytest_cache/
+.cache/
+
+# Misc
+*.bak
+out/
+tmp/
+.DS_Store
+
+# Deployment & scripts
+fly.toml
+deploy.sh
+bench.sh
+veridrop.service
+
+# Documentation (keep README.md and LICENSE — needed by pyproject.toml)
+DESIGN.md
+CONTRIBUTING.md
+SECURITY.md
+CHANGELOG.md
+OPENAI_API_PROTOCOL_VALIDATION.md
+CLAUDE.md
+docs/
+
+# Tests & scripts & extras
+tests/
+scripts/
+vhs/
